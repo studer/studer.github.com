@@ -18,6 +18,7 @@ h2 { display:flex; align-items:center; gap:20px; color:var(--soft); font:600 13p
 h2::after { content:""; flex:1; border-bottom:1px solid var(--line) }
 .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px }
 .bridge { --accent:#ff968a }
+.maths { --accent:#a3beff }
 .lean { --accent:#ffc16d }
 .enterprise { --accent:#84e9db }
 .luna { --accent:#d5b1ff }
@@ -32,6 +33,10 @@ article p { color:var(--soft); margin-top:10px; text-wrap:pretty; line-height:1.
 article p a { position:relative; text-decoration:underline; text-underline-offset:.15em }
 footer { margin-top:44px; border-top:1px solid var(--line); padding-bottom:40px }
 small { font-size:14px; color:var(--soft) }
+@media(min-width:741px) {
+  .luna { grid-column:1/-1; display:grid; grid-template-columns:1fr 1fr; align-items:center }
+  .luna img { height:100% }
+}
 @media(max-width:940px) {
   .grid { gap:16px }
   article div { padding:20px }

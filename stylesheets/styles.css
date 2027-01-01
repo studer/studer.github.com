@@ -4,9 +4,9 @@ a { text-decoration:none; color:inherit }
 a:hover,a:focus-visible,h1 span,h3 span { color:var(--accent) }
 a:focus-visible { outline:2px solid var(--accent); outline-offset:4px }
 h1,h2,h3,p { margin:0 }
-header,footer,nav,.location { display:flex; align-items:center; gap:10px }
+header,footer,nav { display:flex; align-items:center; gap:10px }
 header,footer { justify-content:space-between; padding:26px 0; font-size:15px; font-weight:500 }
-.location img { border-radius:4px }
+header { padding:19px 0 }
 nav { gap:26px }
 nav span,footer span { color:var(--accent) }
 .intro { position:relative; isolation:isolate; overflow:hidden; background:#191627 url(../images/alps.svg) right center / auto 100% no-repeat; border-radius:22px }
@@ -39,7 +39,7 @@ small { font-size:14px; color:var(--soft) }
   .intro::before { background:linear-gradient(90deg,#191627 4%,#191627de 34%,#19162700 78%) }
 }
 @media(max-width:740px) {
-  header { font-size:14px; padding:20px 0 }
+  header { font-size:14px; padding:13px 0 }
   nav { gap:16px }
   .grid { grid-template-columns:1fr; gap:22px }
   .intro { background-position:90% bottom; background-size:auto 57%; border-radius:16px }
@@ -54,7 +54,6 @@ small { font-size:14px; color:var(--soft) }
 }
 @media(max-width:370px) {
   nav { gap:10px }
-  .location { gap:5px }
   header { font-size:13px }
   article div { padding:17px 15px }
 }

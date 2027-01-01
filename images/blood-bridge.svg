@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="610" height="338" viewBox="670 0 610 338" role="img" aria-labelledby="title desc">
+  <title id="title">Blood Bridge</title>
+  <desc id="desc">A suspension bridge crosses an alpine lake at sunset.</desc>
+  <defs>
+    <radialGradient id="sky" cx=".748" cy=".69" r=".69" gradientTransform="translate(0 -1.04) scale(1 2.5)">
+      <stop stop-color="#f6756c"/><stop offset=".22" stop-color="#983951"/><stop offset=".55" stop-color="#40213d"/><stop offset="1" stop-color="#171525"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffe2a3"/><stop offset="1" stop-color="#ff6267"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#63324e"/><stop offset=".34" stop-color="#30223c"/><stop offset="1" stop-color="#171525"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="#161424"/><stop offset=".5" stop-color="#613043"/><stop offset="1" stop-color="#fca285"/>
+    </linearGradient>
+    <path id="spark" d="M0 -6Q0 0 6 0Q0 0 0 6Q0 0 -6 0Q0 0 0 -6" fill="#ffd0ae"/>
+    <g id="span">
+      <path d="M620 208Q737 202 801 84Q873 182 960 182" fill="none" stroke="#28172e" stroke-width="5"/>
+      <path d="M620 206Q737 200 801 82Q873 180 960 180" fill="none" stroke="#ffac8d" stroke-width="2.6"/>
+      <path d="M667 199V210M689 192V210M711 181V210M733 167V210M755 147V210M777 121V210M829 116V210M853 139V210M877 156V210M901 168V210M925 176V210M949 180V210" fill="none" stroke="#321d34" stroke-width="2.2"/>
+      <path d="M794 261V72H809V261M783 252H820V265H783Z" fill="#20192d"/>
+      <path d="M809 73V253H820" stroke="#ffae8c" stroke-width="3" fill="none"/>
+      <path d="M795 71H808M797 67H806" stroke="#ff846b" stroke-width="2"/>
+      <circle cx="801" cy="62" r="2.7" fill="#ffb48f"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1280V338H0Z"/>
+  <g fill="#ffbeb4">
+    <circle cx="77" cy="55" r="1.3"/><circle cx="206" cy="93" r="1"/><circle cx="303" cy="40" r="1.4"/><circle cx="525" cy="68" r="1.5"/><circle cx="589" cy="118" r="1.3"/><circle cx="740" cy="41" r="1"/><circle cx="892" cy="59" r="1.2"/><circle cx="1090" cy="35" r="1.4"/><circle cx="1178" cy="83" r="1.2"/><circle cx="1240" cy="30" r="1.7"/>
+    <use xlink:href="#spark" x="409" y="77"/><use xlink:href="#spark" x="684" y="89"/><use xlink:href="#spark" x="1040" y="54"/><use xlink:href="#spark" x="1208" y="56"/>
+  </g>
+  <circle cx="960" cy="173" r="111" fill="#fb8069" opacity=".1"/>
+  <circle cx="960" cy="173" r="96" fill="url(#sun)"/>
+  <path fill="#ae485b" d="M834 147h76l-84 3zm176 12h83l-66 3zM915 132l-127 1 79-4z" opacity=".42"/>
+  <path fill="#85384f" d="M495 258L672 155 717 182 806 140 852 178 884 165 956 223 1051 154 1088 162 1182 101 1280 158V266H495Z"/>
+  <path fill="#512843" d="M494 263L665 125 688 148 704 153 748 189 771 180 907 254 945 254 1101 163 1132 184 1250 89 1280 118V275Z"/>
+  <path fill="#ac4e61" d="M665 125L688 148 704 153 748 189 708 170 694 171 690 160 688 166ZM1250 89L1181 144 1203 135 1218 119 1218 128 1234 115Z"/>
+  <path fill="#30203b" d="M418 255L603 162 748 226 775 217 868 260H1018L1090 214 1135 218 1280 137V270Z"/>
+  <path fill="url(#lake)" d="M0 259H1280V338H0Z"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#eb7374" stroke-width="3" d="M874 260h175M901 266h61m7 0h43M932 273h90M901 280h81m9 0h19M956 289h42m-78 0h22M940 301h35M951 312h44M930 325h28"/>
+    <path stroke="#ffa582" stroke-width="2" d="M923 263h80M908 270h38M948 276h43M946 285h21M951 296h30M939 307h21"/>
+    <path stroke="#94516a" stroke-width="2" d="M694 269h82m49 0h51m178 0h124M754 280h55m259 0h91M726 296h111m-37 12h61m188-10h80M845 286h36m228 26h59M869 318h36M1164 290h44"/>
+  </g>
+  <use xlink:href="#span"/><use xlink:href="#span" transform="translate(1920 0) scale(-1 1)"/>
+  <path stroke="#191629" stroke-width="10" d="M610 214H1280"/>
+  <path stroke="#ff8e81" stroke-width="2" d="M610 209H1280"/>
+  <path stroke="#ffdaae" stroke-width="3" stroke-dasharray="3 21" d="M620 206H1280"/>
+  <path fill="#171525" d="M0 173L193 234 380 222 521 235 574 206 633 192 680 213 741 277 535 314 414 338H0ZM1280 175L1247 185 1205 234 1165 262 1280 287Z"/>
+  <path fill="url(#light)" d="M0 291L225 304 423 254 479 260 619 228 669 249 516 277 360 307 252 338H0Z" opacity=".19"/>
+</svg>

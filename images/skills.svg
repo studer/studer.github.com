@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="610" height="338" viewBox="670 0 610 338" role="img" aria-labelledby="title desc">
+  <title id="title">Luna Skills</title>
+  <desc id="desc">A crescent moon and a constellation over two observatories on a mountain ridge.</desc>
+  <defs>
+    <radialGradient id="sky" cx=".748" cy=".69" r=".69" gradientTransform="translate(0 -1.04) scale(1 2.5)">
+      <stop stop-color="#be88fb"/><stop offset=".22" stop-color="#6045a1"/><stop offset=".55" stop-color="#312154"/><stop offset="1" stop-color="#171525"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff9db"/><stop offset="1" stop-color="#de9aff"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#563677"/><stop offset=".34" stop-color="#2c2051"/><stop offset="1" stop-color="#171525"/>
+    </linearGradient>
+    <path id="spark" d="M0 -6Q0 0 6 0Q0 0 0 6Q0 0 -6 0Q0 0 0 -6" fill="#fff4e7"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1280V338H0Z"/>
+  <g fill="#d1baff">
+    <circle cx="77" cy="55" r="1.3"/><circle cx="206" cy="93" r="1"/><circle cx="303" cy="40" r="1.4"/><circle cx="525" cy="68" r="1.5"/><circle cx="589" cy="118" r="1.3"/><circle cx="740" cy="41" r="1"/><circle cx="892" cy="59" r="1.2"/><circle cx="1090" cy="35" r="1.4"/><circle cx="1178" cy="83" r="1.2"/><circle cx="1240" cy="30" r="1.7"/>
+    <use xlink:href="#spark" x="409" y="77"/><use xlink:href="#spark" x="684" y="89"/><use xlink:href="#spark" x="1040" y="54"/><use xlink:href="#spark" x="1208" y="56"/>
+  </g>
+
+  <defs>
+    <mask id="moon"><circle fill="white" cx="978" cy="141" r="100"/><circle fill="black" cx="1022" cy="106" r="89"/></mask>
+    <g id="observatory">
+      <path fill="#171525" d="M-46 1V-29A46 46 0 0 1 46 -29V1Z"/>
+      <path fill="#8d6fbc" d="M-45 -29A45 45 0 0 1 40 -50Q1 -77 -24 -29Z"/>
+      <path fill="none" stroke="#e5c7ff" stroke-width="3" d="M-45 -29A45 45 0 0 1 22 -68M-46 -29H46"/>
+      <path fill="#20172e" stroke="#d6adff" stroke-width="2" d="M-22 -68L-46 -100 -33 -110 -7 -73Z"/>
+      <path stroke="#fff0bd" stroke-width="7" stroke-dasharray="5 8" d="M-31 -14H-1"/>
+    </g>
+  </defs>
+  <circle cx="978" cy="141" r="120" fill="#e8bcff" opacity=".06"/>
+  <circle cx="978" cy="141" r="100" fill="url(#sun)" mask="url(#moon)"/>
+  <path stroke="#dec0ff" opacity=".58" stroke-width="1.5" fill="none" d="M690 157L771 111 812 143 849 74 771 111 730 57M968 114L1021 83 1060 122 1150 95 1213 143"/>
+  <g fill="#fff7d3">
+    <circle cx="690" cy="157" r="3"/><circle cx="771" cy="111" r="5"/><circle cx="812" cy="143" r="3"/><circle cx="849" cy="74" r="4"/><circle cx="730" cy="57" r="3"/>
+    <circle cx="968" cy="114" r="3"/><circle cx="1021" cy="83" r="5"/><circle cx="1060" cy="122" r="3"/><circle cx="1150" cy="95" r="4"/><circle cx="1213" cy="143" r="3"/>
+  </g>
+  <path fill="#684690" d="M440 273L707 169 822 225 847 198 997 243 1092 172 1157 193 1280 126V280Z"/>
+  <path fill="#3b285e" d="M512 255L670 190 819 252 905 224 970 268 1150 190 1190 200 1280 154V314H512Z"/>
+  <path fill="url(#lake)" d="M0 265H1280V338H0Z"/>
+  <path stroke="#b484f6" opacity=".63" stroke-width="3" d="M816 272h218M845 278h87m17 0h40M860 285h104M914 296h81M862 305h82M834 322h37M945 319h30"/>
+  <use xlink:href="#observatory" transform="translate(785 272) scale(.61)"/>
+  <use xlink:href="#observatory" transform="translate(1148 251)"/>
+  <path fill="#171525" d="M1280 201L1200 240 1101 247 1041 274 938 309 845 338H1280ZM526 219L684 255 812 268 867 291 795 308 556 299Z"/>
+  <path stroke="#c992f3" stroke-width="2" fill="none" d="M891 330l134-42 42-7 21-20 54-8"/>
+  <path fill="#171525" d="M0 210L183 254 323 233 399 254 526 219 643 261 771 300 366 338H0Z"/>
+  <path fill="#ffffff" opacity=".043" d="M0 310L289 290 467 250 526 219 491 253 661 274 452 286 254 338H0Z"/>
+</svg>

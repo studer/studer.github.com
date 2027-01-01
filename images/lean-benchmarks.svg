@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="610" height="338" viewBox="670 0 610 338" role="img" aria-labelledby="title desc">
+  <title id="title">Lean Benchmarks</title>
+  <desc id="desc">A marked route climbs a snow-covered summit above an alpine lake.</desc>
+  <defs>
+    <radialGradient id="sky" cx=".748" cy=".69" r=".69" gradientTransform="translate(0 -1.04) scale(1 2.5)">
+      <stop stop-color="#f79a54"/><stop offset=".22" stop-color="#92454a"/><stop offset=".55" stop-color="#422942"/><stop offset="1" stop-color="#171525"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffedab"/><stop offset="1" stop-color="#ff9145"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#734044"/><stop offset=".34" stop-color="#382238"/><stop offset="1" stop-color="#171525"/>
+    </linearGradient>
+    <path id="spark" d="M0 -6Q0 0 6 0Q0 0 0 6Q0 0 -6 0Q0 0 0 -6" fill="#ffe1a0"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1280V338H0Z"/>
+  <g fill="#ffd391">
+    <circle cx="77" cy="55" r="1.3"/><circle cx="206" cy="93" r="1"/><circle cx="303" cy="40" r="1.4"/><circle cx="525" cy="68" r="1.5"/><circle cx="589" cy="118" r="1.3"/><circle cx="740" cy="41" r="1"/><circle cx="892" cy="59" r="1.2"/><circle cx="1090" cy="35" r="1.4"/><circle cx="1178" cy="83" r="1.2"/><circle cx="1240" cy="30" r="1.7"/>
+    <use xlink:href="#spark" x="409" y="77"/><use xlink:href="#spark" x="684" y="89"/><use xlink:href="#spark" x="1040" y="54"/><use xlink:href="#spark" x="1208" y="56"/>
+  </g>
+
+  <circle cx="1000" cy="157" r="124" fill="#ffc16d" opacity=".1"/>
+  <circle cx="1000" cy="157" r="106" fill="url(#sun)"/>
+  <path fill="#99494b" d="M545 265L707 174 757 196 857 132 903 179 1034 216 1179 144 1220 164 1280 129V278H545Z"/>
+  <path fill="#5d3341" d="M523 270L722 143 802 192 867 177 976 233 1159 155 1187 175 1280 116V270Z"/>
+  <path fill="#302039" d="M579 276L767 205 795 166 827 157 871 90 909 138 948 122 1005 58 1056 148 1075 158 1112 219 1198 265V283Z"/>
+  <path fill="#b65c47" d="M1005 58L1056 148 1075 158 1112 219 1060 193 1024 140 1007 127 986 152Z"/>
+  <path fill="#ffe0a2" d="M948 122L1005 58 1039 118 1010 96 1006 117 993 104 979 124 982 99ZM843 133L871 90 909 138 877 117 872 130 865 115Z"/>
+  <path fill="#724144" d="M871 90L883 137 916 167 902 190 953 142 978 116 927 146 909 138Z"/>
+  <path fill="#211a30" d="M596 265L839 201 894 225 977 168 1046 225 1082 208 1131 223 1238 132 1280 160V287H596Z"/>
+  <path fill="url(#lake)" d="M0 266H1280V338H512Z"/>
+  <path fill="#171525" d="M1280 209L1225 242 1173 256 1110 284 1280 302Z"/>
+  <path stroke="#ffb35f" stroke-width="2.6" fill="none" stroke-dasharray="5 5" d="M680 273L778 228 849 210 821 185 909 163 945 133 1005 58"/>
+  <g fill="#ffdc91" stroke="#553044" stroke-width="3">
+    <circle cx="778" cy="228" r="6"/><circle cx="849" cy="210" r="6"/><circle cx="821" cy="185" r="6"/><circle cx="909" cy="163" r="6"/><circle cx="945" cy="133" r="6"/>
+  </g>
+  <path stroke="#fff4cb" stroke-width="3" d="M1005 59V25"/><path fill="#ff6e4e" d="M1006 25L1035 32 1006 42Z"/>
+  <path stroke="#e39460" stroke-width="3" opacity=".68" d="M790 273h99m118 0h115M853 280h91m31 0h68M901 288h58m33 0h108M852 300h53m72 0h72M915 311h89M863 321h23m137-3h37"/>
+  <path fill="#171525" d="M0 210L183 254 323 233 399 254 526 219 643 261 771 300 366 338H0Z"/>
+  <path fill="#ffffff" opacity=".043" d="M0 310L289 290 467 250 526 219 491 253 661 274 452 286 254 338H0Z"/>
+</svg>

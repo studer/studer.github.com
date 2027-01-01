@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
   <title>Théo Studer — Security &amp; AI</title>
-  <meta name="description" content="Théo Studer’s projects in enterprise security, AI agents and formal mathematics, including local Lean benchmarks on Apple silicon.">
+  <meta name="description" content="Projects by Théo Studer in enterprise security, AI agents and formal mathematics. Explore Blood Bridge, Lean Benchmarks, AI-Native Enterprise and Luna Skills.">
   <link rel="icon" href="swiss.svg">
   <link rel="stylesheet" href="stylesheets/styles.css">
-  <script defer src="javascripts/landscape.js"></script>
 </head>
 <body>
   <header>
-    <span class="location"><img src="swiss.svg" alt="" width="22" height="22"> Switzerland</span>
+    <span class="location"><img src="swiss.svg" alt="" width="21" height="21">Switzerland</span>
     <nav aria-label="Profiles">
       <a href="https://github.com/studer">GitHub <span aria-hidden="true">↗</span></a>
       <a href="https://www.linkedin.com/in/theo-studer/">LinkedIn <span aria-hidden="true">↗</span></a>
@@ -20,37 +20,42 @@
   <main>
     <section class="intro" aria-labelledby="name">
       <div>
-        <h1 id="name">Théo Studer<span>.</span></h1>
+        <h1 id="name">Théo <span>Studer</span></h1>
         <p>I work in cyber security. I explore how AI agents can use enterprise systems safely and how local models can prove mathematical statements.</p>
       </div>
-      <canvas width="1200" height="720" aria-hidden="true"></canvas>
     </section>
     <section aria-labelledby="projects">
       <h2 id="projects">Selected projects</h2>
-      <a class="project" href="https://github.com/studer/blood-bridge">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M2 32h44M11 9v31M37 9v31M2 28q5-1 9-15 13 28 26 0 4 14 9 15M17 23v9m7-5v5m7-9v9"/></svg>
-        <h3>Blood Bridge</h3>
-        <p>Give AI agents read-only access to websites you choose. A local MCP server and desktop app built in Blood.</p>
-        <span aria-hidden="true">↗</span>
-      </a>
-      <a class="project" href="https://studer.github.io/lean-benchmarks/">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 41V28h7v13zM20 41V17h7v24zM35 41V6h7v35z"/></svg>
-        <h3>Lean Benchmarks</h3>
-        <p>Compare eight local AI setups across 120 proof attempts on Apple silicon. Explore the leaderboard and raw data.</p>
-        <span aria-hidden="true">↗</span>
-      </a>
-      <a class="project" href="https://github.com/studer/ai-native-enterprise">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M3 15 24 4l21 11-21 11zM3 24l21 11 21-11M3 33l21 11 21-11"/></svg>
-        <h3>AI-Native Enterprise</h3>
-        <p>A reference architecture for controlling what AI agents can access and do, with a business continuity planning example.</p>
-        <span aria-hidden="true">↗</span>
-      </a>
-      <a class="project" href="https://github.com/studer/skills">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="10" r="6"/><circle cx="10" cy="37" r="6"/><circle cx="38" cy="37" r="6"/><path d="M24 16v8H10v7m14-7h14v7"/></svg>
-        <h3>Luna Skills</h3>
-        <p>Two skills for Codex. Swarm splits work between agents. Critic challenges assumptions and checks the evidence.</p>
-        <span aria-hidden="true">↗</span>
-      </a>
+      <div class="grid">
+        <article class="bridge">
+          <img src="images/blood-bridge.svg" alt="" width="610" height="338">
+          <div>
+            <h3><a href="https://github.com/studer/blood-bridge">Blood <span>Bridge</span></a></h3>
+            <p>Give AI agents read-only access to sites you choose. Add a site to the local MCP server with a JSON plugin.</p>
+          </div>
+        </article>
+        <article class="lean">
+          <img src="images/lean-benchmarks.svg" alt="" width="610" height="338">
+          <div>
+            <h3><a href="https://studer.github.io/lean-benchmarks/">Lean <span>Benchmarks</span></a></h3>
+            <p>Compare eight local AI setups across 120 proof attempts on Apple silicon. Explore the leaderboard and <a href="https://github.com/studer/lean-benchmarks">raw data</a>.</p>
+          </div>
+        </article>
+        <article class="enterprise">
+          <img src="images/ai-native-enterprise.svg" alt="" width="610" height="338">
+          <div>
+            <h3><a href="https://github.com/studer/ai-native-enterprise">AI-Native <span>Enterprise</span></a></h3>
+            <p>Decide what agents can access and who approves each action. Follow a business continuity plan from review to sign-off.</p>
+          </div>
+        </article>
+        <article class="luna">
+          <img src="images/skills.svg" alt="" width="610" height="338">
+          <div>
+            <h3><a href="https://github.com/studer/skills">Luna <span>Skills</span></a></h3>
+            <p>Two skills for Codex. Swarm splits work across Luna agents. Critic checks the evidence behind a proposed answer.</p>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
   <footer><small>© Théo Studer</small><a href="https://github.com/studer?tab=repositories">All repositories <span aria-hidden="true">↗</span></a></footer>
